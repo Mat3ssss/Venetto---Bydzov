@@ -23,7 +23,7 @@ export default function Hero() {
 
 
 {/* Content */}
-        <div className="relative z-10 flex flex-col items-center gap-6 text-center px-4">
+        <div className="relative z-10 flex flex-col items-center gap-6 text-center px-4 -translate-y-16">
           {/* Subtitle — from top */}
           <motion.p
             className="uppercase tracking-[0.4em] text-white text-lg font-medium"
@@ -46,14 +46,14 @@ export default function Hero() {
             Venetto
           </motion.h1>
 
-          {/* Phone CTA — fade up */}
+          {/* Phone CTA — fade up + levitate */}
           <motion.button
             onClick={() => setShowCall(true)}
             className="mt-2 cursor-pointer"
             aria-label="Zavolat na číslo 607 741 803"
             initial={{ opacity: 0, y: 32 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.9, ease: "easeOut" }}
+            animate={{ opacity: 1, y: [0, -8, 0] }}
+            transition={{ duration: 0.7, delay: 0.9, ease: "easeOut", y: { delay: 1.6, duration: 2.4, repeat: Infinity, ease: "easeInOut" } }}
             whileHover={{ scale: 1.06 }}
             whileTap={{ scale: 0.95 }}
           >
