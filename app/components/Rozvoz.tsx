@@ -5,15 +5,14 @@ import { motion, useInView } from "framer-motion";
 
 export default function Rozvoz() {
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-100px" });
+  const inView = useInView(ref, { once: true, margin: "0px" });
 
   return (
     <section id="rozvoz" className="scroll-mt-24 flex flex-col md:flex-row min-h-[300px]">
       {/* Left — info slides from left */}
-      <div className="flex-1 bg-white px-10 py-8 flex flex-col gap-6 relative overflow-hidden">
+      <div ref={ref} className="flex-1 bg-white px-10 py-8 flex flex-col gap-6 relative overflow-hidden">
         {/* Scooter — přijede zleva a zabrzdí */}
         <motion.img
-          ref={ref}
           src="/skutrskutrskutr.svg"
           alt=""
           aria-hidden="true"
