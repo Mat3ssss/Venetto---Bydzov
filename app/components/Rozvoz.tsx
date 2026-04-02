@@ -33,7 +33,7 @@ export default function Rozvoz() {
         <p className="text-black font-black text-4xl tracking-tight relative z-10">607 741 803</p>
         <div className="flex flex-col sm:flex-row gap-10 relative z-10">
           <div>
-            <p className="text-black font-black uppercase text-sm tracking-widest">Městec Králové</p>
+            <p className="text-black font-black uppercase text-sm tracking-widest">Nový Bydžov</p>
             <p className="text-black/50 text-sm mt-1">při objednávce do 300 Kč - 20 Kč</p>
           </div>
           <div>

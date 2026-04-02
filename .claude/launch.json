@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "Next.js dev server",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", "cd /Users/matejhartman/Desktop/Venetto-web && PATH=/usr/local/bin:$PATH exec /usr/local/bin/node node_modules/.bin/next dev"],
       "port": 3000,
       "autoPort": false
     }
