@@ -111,7 +111,7 @@ export default function Menu() {
 
         {/* Note */}
         <FadeIn delay={0.15}>
-          <p className="text-center text-white/50 text-sm mb-8 uppercase tracking-widest">Menu +70 Kč</p>
+          <p className="text-center text-white/50 text-sm mb-8 uppercase tracking-widest">cena Single / Menu</p>
         </FadeIn>
 
         {/* Category tabs */}
