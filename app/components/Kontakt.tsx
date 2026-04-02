@@ -42,7 +42,7 @@ export default function Kontakt() {
                 </div>
               ))}
             </div>
-            <p className="text-black/40 text-xs mt-4">Doba rozvozu je stejná jako otevírací doba prodejny.</p>
+
           </FadeIn>
 
           {/* Adresa */}
