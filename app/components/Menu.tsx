@@ -49,7 +49,7 @@ const menuData: Record<string, MenuItem[]> = {
     { name: "Pulled Pork Burger", desc: "bulka | coleslaw | mayo | trhané vepřové maso", price: "199 / 269 Kč" },
   ],
   "saláty": [
-    { name: "Salát s kuřecím masem", desc: "ledový salát | bylinkový dresink | slanina | 2× kuřecí strips | opečený chléb", price: "179 Kč" },
+    { name: "Salát s kuřecím masem", desc: "ledový salát | bylinkový dresink | slanina | 2× kuřecí strips | opečený chléb", price: "179 Kč", image: "/salatek.jpeg" },
   ],
   tortily: [
     { name: "Chicken Wrap", desc: "tortilla | kuřecí stripsy | slanina | hranolky | BBQ | sýr", price: "179 / 249 Kč", image: "/tortilka .png" },
