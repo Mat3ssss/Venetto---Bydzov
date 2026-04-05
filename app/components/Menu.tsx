@@ -188,25 +188,6 @@ export default function Menu() {
                   <div className="flex-shrink-0 relative" style={{ width: 112, height: 112 }}>
                     <div className="absolute inset-0 rounded overflow-hidden">
                       <Image src={item.image ?? "/burger.png"} alt={item.name} fill sizes="224px" quality={90} className="object-cover" />
-                      {item.hot && (
-                        /* eslint-disable-next-line @next/next/no-img-element */
-                        <img
-                          src="/fire.gif"
-                          alt=""
-                          aria-hidden="true"
-                          className="pointer-events-none select-none absolute opacity-0 group-hover:opacity-50 transition-opacity duration-300"
-                          style={{
-                            width: "100%",
-                            height: "80%",
-                            bottom: 0,
-                            left: "50%",
-                            transform: "translateX(-50%)",
-                            mixBlendMode: "screen",
-                            objectFit: "cover",
-                            zIndex: 2,
-                          }}
-                        />
-                      )}
                     </div>
                     {item.hot && (
                       <img src="/chilli.svg" alt="chilli" className="absolute -top-3 -left-3 w-8 h-8 drop-shadow-lg" style={{ zIndex: 3 }} />
