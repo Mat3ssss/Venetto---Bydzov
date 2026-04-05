@@ -61,7 +61,7 @@ const menuData: Record<string, MenuItem[]> = {
   ],
   sides: [
     { name: "Hrancle s trhaným masem", desc: "hranolky | trhané vepřové maso | okurka | cibule | cheddarová omáčka (možné i ve spicy verzi)", price: "209 Kč", image: "/hrantrh.jpeg" },
-    { name: "Hrancle se slaninou a cheddarem", desc: "", price: "149 Kč" },
+    { name: "Hrancle se slaninou a cheddarem", desc: "", price: "149 Kč", image: "/hranyslanina.jpeg" },
     { name: "Hrancle", desc: "", price: "59 Kč" },
     { name: "Cheddarové uhlí (5 ks)", desc: "", price: "75 Kč" },
     { name: "Cibuláky (8 ks)", desc: "", price: "69 Kč" },
