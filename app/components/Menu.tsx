@@ -24,7 +24,7 @@ const categories = [
   { id: "omacky", label: "Omáčky" },
 ];
 
-type MenuItem = { name: string; desc: string; price: string; color?: string; hot?: boolean; top?: boolean };
+type MenuItem = { name: string; desc: string; price: string; color?: string; hot?: boolean; top?: boolean; image?: string };
 
 const menuData: Record<string, MenuItem[]> = {
   burgery: [
@@ -52,12 +52,12 @@ const menuData: Record<string, MenuItem[]> = {
     { name: "Salát s kuřecím masem", desc: "ledový salát | bylinkový dresink | slanina | 2× kuřecí strips | opečený chléb", price: "179 Kč" },
   ],
   tortily: [
-    { name: "Chicken Wrap", desc: "tortilla | kuřecí stripsy | slanina | hranolky | BBQ | sýr", price: "179 / 249 Kč" },
-    { name: "Chilli Tortilla", desc: "salát | hovězí maso | jalapeňo | dip | cheddar", price: "189 / 259 Kč", hot: true },
-    { name: "Bacon Tortilla", desc: "salát | hovězí maso | cibule | rajče | okurka | slanina | dip", price: "189 / 259 Kč" },
-    { name: "Double Cheese Tortilla", desc: "salát | hovězí maso | dip | dvojitá slanina | dvojitý cheddar", price: "199 / 269 Kč" },
-    { name: "Blue Tortilla", desc: "salát | hovězí maso | blue cheese | dip | cibulka | slanina", price: "209 / 279 Kč" },
-    { name: "Pulled Pork Tortilla", desc: "trhané vepřové maso | cibulka | cheddar | salát", price: "189 / 259 Kč" },
+    { name: "Chicken Wrap", desc: "tortilla | kuřecí stripsy | slanina | hranolky | BBQ | sýr", price: "179 / 249 Kč", image: "/tortilka .png" },
+    { name: "Chilli Tortilla", desc: "salát | hovězí maso | jalapeňo | dip | cheddar", price: "189 / 259 Kč", hot: true, image: "/tortilka .png" },
+    { name: "Bacon Tortilla", desc: "salát | hovězí maso | cibule | rajče | okurka | slanina | dip", price: "189 / 259 Kč", image: "/tortilka .png" },
+    { name: "Double Cheese Tortilla", desc: "salát | hovězí maso | dip | dvojitá slanina | dvojitý cheddar", price: "199 / 269 Kč", image: "/tortilka .png" },
+    { name: "Blue Tortilla", desc: "salát | hovězí maso | blue cheese | dip | cibulka | slanina", price: "209 / 279 Kč", image: "/tortilka .png" },
+    { name: "Pulled Pork Tortilla", desc: "trhané vepřové maso | cibulka | cheddar | salát", price: "189 / 259 Kč", image: "/tortilka .png" },
   ],
   sides: [
     { name: "Hrancle s trhaným masem", desc: "hranolky | trhané vepřové maso | okurka | cibule | cheddarová omáčka (možné i ve spicy verzi)", price: "209 Kč" },
@@ -187,7 +187,7 @@ export default function Menu() {
                 ) : (
                   <div className="flex-shrink-0 relative" style={{ width: 112, height: 112 }}>
                     <div className="absolute inset-0 rounded overflow-hidden">
-                      <Image src="/burger.png" alt={item.name} fill sizes="112px" className="object-cover" />
+                      <Image src={item.image ?? "/burger.png"} alt={item.name} fill sizes="224px" quality={90} className="object-cover" />
                       {item.hot && (
                         /* eslint-disable-next-line @next/next/no-img-element */
                         <img
