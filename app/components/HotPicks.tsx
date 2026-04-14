@@ -18,7 +18,7 @@ export default function HotPicks() {
       {/* Heading — from top */}
       <FadeIn direction="down" className="text-center mb-12">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/hot1.svg" alt="Hot Picks Týdne" className="mx-auto max-h-36 w-auto" />
+        <img src="/hot1.svg" alt="Hot Picks Týdne" className="mx-auto h-36 w-auto" />
       </FadeIn>
 
       {/* Cards grid — staggered from bottom */}

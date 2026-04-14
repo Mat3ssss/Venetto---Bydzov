@@ -24,7 +24,7 @@ export default function Objednavka() {
         {/* Centered heading */}
         <div className="text-center mb-7">
           <p className="text-black/30 text-xs uppercase tracking-[0.3em] mb-4">— Kontaktujte nás</p>
-          <h2 className="font-black uppercase text-black leading-[0.88] text-4xl md:text-5xl lg:text-6xl mb-4">
+          <h2 className="font-black uppercase text-black leading-[0.88] text-5xl md:text-6xl lg:text-7xl mb-4">
             Dotaz
             <br />
             <span className="text-black/25" style={{ fontFamily: "var(--font-dripping-marker)", letterSpacing: "0.1em" }}>/ Reklamace</span>

@@ -43,7 +43,7 @@ export default function Recenze() {
 
         <FadeIn direction="down">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/recenze.svg" alt="Recenze" className="max-h-20 md:max-h-36 w-auto mx-auto" />
+          <img src="/recenze.svg" alt="Recenze" className="h-36 w-auto mx-auto" />
         </FadeIn>
 
         <FadeIn className="w-full">

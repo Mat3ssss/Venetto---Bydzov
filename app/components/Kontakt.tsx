@@ -25,7 +25,7 @@ export default function Kontakt() {
         {/* Nadpis */}
         <FadeIn direction="down">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/kontakt.svg" alt="Kontakt" className="h-24 mb-12" />
+          <img src="/kontakt.svg" alt="Kontakt" className="h-36 w-auto mx-auto mb-12" />
         </FadeIn>
 
         {/* Grid obsahu */}

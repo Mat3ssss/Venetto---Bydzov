@@ -106,7 +106,7 @@ export default function Menu() {
         {/* Heading */}
         <FadeIn direction="down" className="text-center mb-10">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/menu.svg" alt="Menu" className="mx-auto max-h-36 w-auto" />
+          <img src="/menu.svg" alt="Menu" className="mx-auto h-36 w-auto" />
         </FadeIn>
 
         {/* Note */}
