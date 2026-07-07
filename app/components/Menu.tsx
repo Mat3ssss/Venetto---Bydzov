@@ -66,6 +66,7 @@ const menuData: Record<string, MenuItem[]> = {
     { name: "Cheddarové uhlí (5 ks)", desc: "", price: "75 Kč" },
     { name: "Cibuláky (8 ks)", desc: "", price: "69 Kč" },
     { name: "BBQ Hot Wings", desc: "7 ks pikantních křidýlek v kukuřičné krustě", price: "199 / 269 Kč", image: "/wings.png" },
+    { name: "Slider", desc: "speciální bulka | 80 g masa | kečup | hořčice | cibule | okurka", price: "129 Kč" },
     { name: "Chicken Strips", desc: "6 ks + 2× dip", price: "199 / 269 Kč" },
   ],
   omacky: [
