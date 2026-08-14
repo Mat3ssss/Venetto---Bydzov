@@ -47,7 +47,6 @@ const menuData: Record<string, MenuItem[]> = {
     { name: "Blue Cheese Burger", desc: "bulka | hovězí maso | česnekový dip | slanina | blue cheese | salátek | pražená cibulka", price: "209 / 279 Kč" },
     { name: "Chicken Burger", desc: "bulka | kuřecí maso | salát | slanina | rajče | okurka | dip", price: "189 / 259 Kč" },
     { name: "Pulled Pork Burger", desc: "bulka | coleslaw | mayo | trhané vepřové maso", price: "199 / 269 Kč" },
-    { name: "Slider", desc: "speciální bulka | 80 g masa | kečup | hořčice | cibule | okurka", price: "129 Kč" },
   ],
   "saláty": [
     { name: "Salát s kuřecím masem", desc: "ledový salát | bylinkový dresink | slanina | 2× kuřecí strips | opečený chléb", price: "179 Kč", image: "/salatek.jpeg" },
